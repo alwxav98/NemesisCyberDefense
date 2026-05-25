@@ -1,4 +1,4 @@
-# 🛡️ Nemesis Cyber Defense
+# Nemesis Cyber Defense
 ## Sistema Inteligente de Predicción y Prevención de Ciberataques con Deep Learning
 
 **Universidad Central del Ecuador – Facultad de Ingeniería y Ciencias Aplicadas**
@@ -6,7 +6,7 @@
 
 ---
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 Nemesis_Cyber_Defense/
@@ -25,7 +25,7 @@ Nemesis_Cyber_Defense/
 
 ---
 
-## 🚀 Instalación y Ejecución
+## Instalación y Ejecución
 
 ### 1. Requisitos previos
 - Python 3.9 o superior
@@ -98,7 +98,7 @@ Dataset Sintético → Limpieza → Feature Engineering → Normalización → T
 
 ---
 
-## 📊 Métricas de Evaluación (§2.6)
+## Métricas de Evaluación (§2.6)
 
 El sistema prioriza el **Recall** para minimizar Falsos Negativos:
 > Un Falso Negativo en ciberseguridad = ataque exitoso no detectado
@@ -111,7 +111,7 @@ F1-Score   = 2 × (P × R) / (P + R)
 
 ---
 
-## 🌐 API REST (§3.1.2)
+## API REST (§3.1.2)
 
 Documentación automática disponible en: **http://127.0.0.1:8000/docs**
 
@@ -127,7 +127,7 @@ Documentación automática disponible en: **http://127.0.0.1:8000/docs**
 
 ---
 
-## 🔧 Solución de Problemas
+## Solución de Problemas
 
 **"Modelos no cargados"** → Ejecuta primero `python entrenar_nemesis.py`
 
