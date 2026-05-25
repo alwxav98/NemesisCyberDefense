@@ -1,0 +1,22 @@
+@echo off
+echo ================================================
+echo   NEMESIS CYBER DEFENSE - Instalacion Rapida
+echo ================================================
+echo.
+
+echo [1/3] Creando entorno virtual...
+python -m venv venv
+call venv\Scripts\activate
+
+echo [2/3] Instalando dependencias...
+pip install -r requirements.txt
+
+echo [3/3] Entrenando el sistema (primera vez)...
+python entrenar_nemesis.py --samples 3000 --epochs 20
+
+echo.
+echo ================================================
+echo   Entrenamiento completado!
+echo   Iniciando dashboard en http://127.0.0.1:8000
+echo ================================================
+python app.py
